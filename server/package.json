@@ -1,0 +1,15 @@
+{
+  "name": "itasset-rack-api",
+  "version": "1.0.0",
+  "description": "Node.js REST API for ITAsset & Rack",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.6"
+  }
+}
